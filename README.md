@@ -21,6 +21,150 @@
     <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
 </p>
 
+```mermaid
+mindmap
+  root((C++))
+
+    Fundamentals
+      Variables
+      Constants
+      Data Types
+      Operators
+      Expressions
+      Functions
+      Scope
+      References
+      Namespaces
+
+    Control Flow
+      if else
+      switch
+      for
+      while
+      do while
+      break
+      continue
+
+    Memory Management
+      Stack
+      Heap
+      Pointers
+      References
+      Pointer Arithmetic
+      Smart Pointers
+        unique_ptr
+        shared_ptr
+        weak_ptr
+      RAII
+
+    Object Oriented Programming
+      Classes
+      Objects
+      Constructors
+      Destructors
+      Encapsulation
+      Inheritance
+      Polymorphism
+      Virtual Functions
+      Abstract Classes
+      Friend Functions
+
+    Generic Programming
+      Function Templates
+      Class Templates
+      Specialization
+      Variadic Templates
+      Concepts
+
+    STL Containers
+      Sequence
+        vector
+        deque
+        list
+        array
+        forward_list
+
+      Associative
+        set
+        multiset
+        map
+        multimap
+
+      Unordered
+        unordered_set
+        unordered_map
+
+      Adaptors
+        stack
+        queue
+        priority_queue
+
+    STL Algorithms
+      sort
+      stable_sort
+      find
+      binary_search
+      transform
+      copy
+      count
+      remove
+      lower_bound
+      upper_bound
+
+    Iterators
+      Input
+      Output
+      Forward
+      Bidirectional
+      Random Access
+
+    Error Handling
+      Exceptions
+      try
+      catch
+      throw
+      noexcept
+
+    Concurrency
+      thread
+      mutex
+      condition_variable
+      future
+      promise
+      async
+      jthread
+
+    File System
+      fstream
+      filesystem
+      paths
+      directories
+
+    Modern C++
+      Move Semantics
+      Perfect Forwarding
+      Lambda
+      constexpr
+      consteval
+      Ranges
+      Coroutines
+      Modules
+
+    System Programming
+      Processes
+      IPC
+      Networking
+      Shared Memory
+      Sockets
+
+    Advanced
+      Meta Programming
+      Design Patterns
+      Compiler Internals
+      Memory Layout
+      Optimization
+```
+
 ## 📖 Contents
 - [List of C++ coding Guide](#list-of-c-coding-guide)
 - [My Other Awesome Lists](#my-other-awesome-lists)

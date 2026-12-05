@@ -1,25 +1,9 @@
 <div align="center">
     <p align="center">
         <a href="https://github.com/cybersecurity-dev/awesome-cpp-programming-language">
-          <img width="10%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/Cpp_logo.svg" />
+          <img width="7%" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/Cpp_logo.svg" />
         </a>
     </p>
-
-# **`Awesome`** C++ [Style](https://wikipedia.org/wiki/Programming_style) Guide [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[**`C++11`**](https://wikipedia.org/wiki/C%2B%2B11) | [**`C++14`**](https://en.wikipedia.org/wiki/C%2B%2B14) | [**`C++17`**](https://en.wikipedia.org/wiki/C%2B%2B17) | [**`C++20`**](https://en.wikipedia.org/wiki/C%2B%2B20) | [**`C++23`**](https://en.wikipedia.org/wiki/C%2B%2B23) | [**`C++26`**](https://en.wikipedia.org/wiki/C%2B%2B26)
-</div>
-
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)]() 
-[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)]()
-
-<p align="center">
-    <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
-    &nbsp;
-    <a href="https://www.youtube.com/@CyberThreatDefence"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
-    &nbsp;
-    <a href="https://cyberthreatdefence.com/my_awesome_lists"><img height="20" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/blog.svg" alt="My Awesome Lists"></a>
-    <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
-</p>
 
 ```mermaid
 mindmap
@@ -163,6 +147,68 @@ mindmap
       Compiler Internals
       Memory Layout
       Optimization
+```
+
+# **`Awesome`** C++ [Style](https://wikipedia.org/wiki/Programming_style) Guide [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[**`C++11`**](https://wikipedia.org/wiki/C%2B%2B11) | [**`C++14`**](https://en.wikipedia.org/wiki/C%2B%2B14) | [**`C++17`**](https://en.wikipedia.org/wiki/C%2B%2B17) | [**`C++20`**](https://en.wikipedia.org/wiki/C%2B%2B20) | [**`C++23`**](https://en.wikipedia.org/wiki/C%2B%2B23) | [**`C++26`**](https://en.wikipedia.org/wiki/C%2B%2B26)
+</div>
+
+[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white)]() 
+[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)]()
+
+<p align="center">
+    <a href="https://github.com/cybersecurity-dev/"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/github.svg" alt="GitHub"></a>
+    &nbsp;
+    <a href="https://www.youtube.com/@CyberThreatDefence"><img height="25" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/youtube.svg" alt="YouTube"></a>
+    &nbsp;
+    <a href="https://cyberthreatdefence.com/my_awesome_lists"><img height="20" src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/blog.svg" alt="My Awesome Lists"></a>
+    <img src="https://github.com/cybersecurity-dev/cybersecurity-dev/blob/main/assets/bar.gif">
+</p>
+
+```mermaid
+timeline
+    title Evolution of C++
+
+    1979 : C with Classes
+         : Development begins
+
+    1983 : C++
+         : Language receives its current name
+
+    1985 : First commercial release
+         : Cfront compiler
+
+    1989 : C++ 2.0
+         : Multiple inheritance
+
+    1998 : C++98
+         : First ISO standard
+         : Templates, STL and exceptions
+
+    2003 : C++03
+         : Corrections and clarifications
+
+    2011 : C++11
+         : Lambdas and move semantics
+         : Smart pointers and concurrency
+
+    2014 : C++14
+         : Generic lambdas
+         : Improved constexpr
+
+    2017 : C++17
+         : Structured bindings
+         : Optional, variant and filesystem
+
+    2020 : C++20
+         : Concepts, ranges and modules
+         : Coroutines
+
+    2023 : C++23
+         : Expected and library improvements
+
+    2026 : C++26 development cycle
+         : Next-generation language and library work
 ```
 
 ## 📖 Contents
